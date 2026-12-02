@@ -133,12 +133,11 @@ Projeto acadêmico desenvolvido em equipe na Universidade de Brasília (UnB), co
 
 </div>
 
+
 ## 📈 Gráfico de Atividades
 
 <div align="center">
-
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jvkurihara&theme=tokyo-night&hide_border=true&area=true" />
-
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=SEU_USUARIO&theme=tokyo-night&hide_border=true&area=true" width="100%" />
 </div>
 
 ## 🤝 Vamos nos conectar?
